@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dorton Final Project Dec 2025</title>
+  <!-- uses special fonts for Star Wars theme, imported from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- The layout div contains all the elements of the quiz, including the intro screen, question container, options container, progress bar, and final score display. This structure allows for a clean and organized presentation of the quiz content. -->
+  <div id="layout">
+    <!-- comment for the intro screen, it welcomes the user and provides instructions for the quiz. The start button initiates the quiz when clicked. -->
+    <div id="intro-screen">
+       <h1>Star Wars Trivia: Knowledge Hyperdrive</h1>
+       <p>Welcome, Rebel Operative. Your mission is to navigate through 5 galactic questions. Each correct answer powers your hyperdrive. Complete the mission to escape the Death Star!</p>
+       <button id="start-button">Start Mission</button>
+    </div>
+    <!-- the question container displays the current question being asked in the quiz. The question text is dynamically updated based on the user's progress through the quiz. This allows for a seamless and interactive experience as users answer each question. -->
+    <div id="question-container">
+       <h2 id="question-text"></h2>
+    </div>  
+    <!-- options container holds the answer choices for each question. The options are dynamically generated based on the current question, allowing users to select their answer. This interactive element is for engaging users and providing immediate feedback on their choices. -->
+    <div id="options-container"></div>
+    <button id="next-button" class="hidden">Next</button>
+    <!-- feedback provides immediate feedback to the user after they select an answer. The feedback is dynamically updated based on the user's interactions with the quiz. -->
+    <div id="feedback"></div>
+    <!--  progress bar visually represents the user's progress through the quiz; indicates the current status of the quiz, while the final score is displayed at the end of the quiz. -->
+    <div id="progress-wrapper"></div>
+    <div id="progress-label">Knowledge Hyperdrive Status</div>
+    <div id="progress-container">
+    <div id="progress-bar"></div>
+      </div>
+    <!-- final score and restart button are displayed at the end of the quiz. The final score shows the user's performance, while the restart button allows them to retake the quiz if they wish. -->  
+    <div id="final-score" class="hidden"></div>
+    <button id="restart-button" class="hidden">Restart Quiz</button>
+    <!-- see the deathstar.js for explaination of this- canvas to create the death star animation -->
+    <canvas id="deathstarCanvas" width="200" height="200"></canvas>
+  </div>
+  <script type="module" src="scripts/app.js"></script>
+  <!-- there are no img elements in html, this it is compliant with alt attribute requirement for accessibility -->
+</body>
+</html>
